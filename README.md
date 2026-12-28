@@ -1,6 +1,6 @@
 # AI TPM Practitioner Track — Batch 2 · Completed Workbooks and Capstones
 
-**Learner:** Aravind · **Programme:** UST AI Technical Program Manager — Practitioner Track (Batch 2), Sessions 1–14
+**Learner:** Aravind Kattamuri· **Programme:** UST AI Technical Program Manager — Practitioner Track (Batch 2), Sessions 1–14
 **Case:** Aranya General Insurance — ClearClaim (Part A) and Policy Servicing Phase 2 (Part B). Everything in the case is fictional training data.
 
 This repo holds 14 completed session workbooks and 2 capstone submissions. Each lab follows the same order the instructor asked for: the prompt I ran, Claude's first answer, Claude's self-check, then my corrected answer and the reflection boxes.
